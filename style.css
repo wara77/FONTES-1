@@ -1,0 +1,43 @@
+/*importando fonte do google */
+@import url('https://fonts.googleapis.com/css2?family=Coral+Pixels&family=Pixelify+Sans:wght@400..700&display=swap');
+@import url('https://fonts.cdnfonts.com/css/minecraft-4');
+@import url('https://fonts.cdnfonts.com/css/whiplash');
+@import url('https://fonts.cdnfonts.com/css/ninja-naruto');
+
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+
+}
+h1{
+    font-family: "Pixelify Sans", sans-serif;
+    font-optical-sizing: auto;
+    font: weight 100px;
+    font-style: normal; /*Alterar o estilo da fonte*/
+   font-size: 60px;
+}
+p{
+    font-family: "Pixelify Sans", sans-serif;
+  font-optical-sizing: auto;
+  font: weight 100px;;
+  font-style: normal;
+}/*altera a largura da fonte, com */
+h2{
+    font-family: 'Minecraft', sans-serif;
+    font-size: 150px;
+    text-align: center;
+}
+h3{
+    font-family: 'Whiplash', sans-serif;
+    font-size: 900%;
+    text-align: center;
+    
+}
+h4{
+    font-family: 'Ninja Naruto', sans-serif;
+    font-size: 80px;
+    text-align: center;
+
+
+}
