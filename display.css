@@ -1,0 +1,22 @@
+/*reset basic*/
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+.card{
+    width: 420px;
+    display: inline-block;
+    text-align: center;
+    
+}
+.card img{
+    width: 400px;
+    border-radius: 10px;
+
+}
+.musicas{
+   
+    width: 100%;
+    text-align: center;
+}
